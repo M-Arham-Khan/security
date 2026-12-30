@@ -82,13 +82,13 @@ security/
 - Build-time CSP meta tag: `default-src 'self'`, `script-src 'self'`, no remote fonts, images, or connections; `object-src 'none'`; `form-action 'none'`.
 - The site does not send credentials or environment values anywhere; no env vars are needed to build or run.
 
-## Deployment (not yet done)
+## Deployment
 
-The GitHub repository `M-Arham-Khan/security` did not exist at build time (HTTP 404) and no `gh` CLI or GitHub credentials were available locally, so nothing was pushed or deployed. To deploy:
+Source is pushed to the public repository **https://github.com/M-Arham-Khan/security** on `main` (first commit `05ff243`, 31 December 2026). The push triggered the `Deploy TRACE / MAK to GitHub Pages` workflow.
 
-1. Create the public repository `M-Arham-Khan/security` and push this `security/` folder as the repository root on `main`.
-2. In **Settings → Pages → Build and deployment → Source**, choose **GitHub Actions**.
-3. The workflow `.github/workflows/pages.yml` runs the checks, builds `dist/`, uploads it, and deploys. The expected URL is https://m-arham-khan.github.io/security/.
+One owner step is still needed before the site can go live: in **Settings → Pages → Build and deployment → Source**, choose **GitHub Actions**. The repository had `has_pages: false` when checked after the push, so `actions/configure-pages@v5` in the deploy job will fail with "Get Pages site failed" until Pages is enabled this way. The `verify` job (typecheck, lint, validate, tests, build) runs independently of that setting.
+
+After Pages is enabled, the workflow in `.github/workflows/pages.yml` publishes `dist/` to **https://m-arham-khan.github.io/security/**. You can re-run the workflow from the Actions tab if the deploy job already failed.
 
 If the repository name differs, change `base` in `vite.config.ts` to `/<repo-name>/` and update `PROFILE.siteUrl` in `src/content/profile.ts`. See `docs/HANDOFF.md` for the post-deploy checklist.
 

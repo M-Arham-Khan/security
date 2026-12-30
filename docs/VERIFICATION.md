@@ -66,7 +66,7 @@ Covered viewports: 1440×900, 1280×720, 768×1024, 390×844, 360×800, and a re
 
 ## Things that could not be checked here
 
-- **Live GitHub Pages deploy.** The site was verified only on the local preview at the same `/security/` base path. See `docs/HANDOFF.md` for the current deploy state. Pages must be enabled with Source = GitHub Actions before the workflow can publish.
+- **Live GitHub Pages deploy.** The site was verified only on the local preview at the same `/security/` base path. Source was pushed to `https://github.com/M-Arham-Khan/security` (`main`, first commit `05ff243`) on 31 December 2026. At the last check the repository reported `has_pages: false`, `https://m-arham-khan.github.io/security/` returned 404, and the triggered workflow run was still `queued`. Pages must be enabled with Source = GitHub Actions before the deploy job can publish. See `docs/HANDOFF.md`.
 - **Real GPU and real phones.** Headless Chrome used software WebGL 2 (SwiftShader). Visual screenshots therefore prove initialisation, layout, and interaction in that renderer, not frame rate or appearance on a physical GPU. Low-end phone GPU performance, battery use, and WebGL context-loss recovery on real devices were not tested.
 - **Other browsers.** Safari (macOS/iOS), Firefox, and Edge were not exercised. `:has()` is used for hiding the mobile inspector button when the sheet is open (supported in current Chrome, Safari, Firefox); on older browsers the button may remain visible under the sheet.
 - **Assistive technology.** Keyboard operation of core controls (range, buttons, palette, Escape, arrow keys on UART bits) was exercised, but no screen-reader session (NVDA, VoiceOver) or forced-colors check was run. Labels, descriptions, and `aria-live` regions exist in the DOM.
