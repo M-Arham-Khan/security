@@ -1,0 +1,383 @@
+{
+  "base": "http://127.0.0.1:4173/security/",
+  "startedAt": "2026-12-30T20:54:55.409Z",
+  "checks": [
+    {
+      "name": "Overview shows the author name",
+      "ok": true,
+      "detail": "Muhammad Arham Khan"
+    },
+    {
+      "name": "Overview title is meaningful",
+      "ok": true,
+      "detail": "TRACE / MAK — Muhammad Arham Khan · TRACE / MAK"
+    },
+    {
+      "name": "Hero name visible in first viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Single canvas mounted",
+      "ok": true,
+      "detail": "canvas count=1"
+    },
+    {
+      "name": "Inspector opens with selected instruction",
+      "ok": true,
+      "detail": "INSPECTOR | SELECTED INSTRUCTION | on path"
+    },
+    {
+      "name": "Default selection (je 0x40100B) is on both executed paths",
+      "ok": true,
+      "detail": "JE belongs to EDI=0 and EDI=7 paths"
+    },
+    {
+      "name": "Hovering a byte highlights its instruction bytes",
+      "ok": true,
+      "detail": "hover bytes=2"
+    },
+    {
+      "name": "Clicking byte +0x05 selects instruction 0x401004",
+      "ok": true,
+      "detail": "/?va=401004&byte=5&input=0&step=3"
+    },
+    {
+      "name": "Selected byte marked separately",
+      "ok": true,
+      "detail": "byte +0x05 = 0x05"
+    },
+    {
+      "name": "Inspector shows rel8 note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage expanded after first interaction",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "EDI=7 preset takes fall-through path",
+      "ok": true,
+      "detail": "je not taken"
+    },
+    {
+      "name": "EDI=7 URL preserves input and va",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "EDI=7 trace returns 1",
+      "ok": true,
+      "detail": "return 1 path: 0x1000 → 0x1002 → 0x1004 → 0x1006 → 0x100B"
+    },
+    {
+      "name": "Next step button advances the cursor",
+      "ok": true,
+      "detail": "step 4/5 · mov eax, 1"
+    },
+    {
+      "name": "Skipped MOV shows outside current path",
+      "ok": true,
+      "detail": "0x401006 skipped on EDI=0"
+    },
+    {
+      "name": "Skipped block is marked in the listing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Decoding .rodata opens the colophon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes the colophon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ctrl+K opens the command palette",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Palette goto navigates to instruction",
+      "ok": true,
+      "detail": "/lab/mak-01?va=401006&input=0&step=2"
+    },
+    {
+      "name": "Palette rejects disallowed command",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Palette xref opens cross-reference lens",
+      "ok": true,
+      "detail": "CROSS-REFERENCE LENS |  | uart"
+    },
+    {
+      "name": "Xref lists genuine occurrences",
+      "ok": true,
+      "detail": "2 occurrences for uart"
+    },
+    {
+      "name": "Escape closes xref and returns to page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "X key opens cross-reference lens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Command team purple opens MAK-02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MAK-02 after fix shows denied and observed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MAK-02 labelled synthetic, not live telemetry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MAK-02 before fix flips detection to missing, denial stays denied",
+      "ok": true,
+      "detail": "badge derived"
+    },
+    {
+      "name": "MAK-02 accessible table present",
+      "ok": true,
+      "detail": "8 rows"
+    },
+    {
+      "name": "MAK-02 copy case link button exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Atlas deep link selects a topic",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Atlas structured list has 12 topics",
+      "ok": true,
+      "detail": "12 cards"
+    },
+    {
+      "name": "Atlas search filters topics",
+      "ok": true,
+      "detail": "1 match \"uart\""
+    },
+    {
+      "name": "UART bit selection decodes 0x41 to A",
+      "ok": true,
+      "detail": "1 0 0 0 0 0 1 0 → 0x41 = \"A\""
+    },
+    {
+      "name": "UART keyboard stepping works",
+      "ok": true,
+      "detail": "/lab/bus-microscope?pin=tx&bit=6"
+    },
+    {
+      "name": "Agent boundary denies external send in decision record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Evidence clock explains misleading raw order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Offset correction aligns markers in true order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Work ledger states no public production case files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Work ledger filters entries",
+      "ok": true,
+      "detail": "all=10, notes=2"
+    },
+    {
+      "name": "Papers page lists two issues and external shelf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Paper 01 opens directly by deep link",
+      "ok": true,
+      "detail": "One byte, two histories"
+    },
+    {
+      "name": "Paper 01 declares site demonstration label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Paper 01 has figures, code, sections, and notes",
+      "ok": true,
+      "detail": "figures=2, code=1, h2=7, notes=1"
+    },
+    {
+      "name": "Paper plain-text view works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Paper 02 section deep link opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About lists verified contact links only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About states no invented credentials",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Lab index lists five labs",
+      "ok": true,
+      "detail": "5 cards"
+    },
+    {
+      "name": "Unknown route shows safe fallback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Amber CRT profile applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Paper profile applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "2D profile keeps the SVG stage and selection intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Motion toggle updates preference",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser back restores previous selection",
+      "ok": true,
+      "detail": "/lab/mak-01?va=401000&input=0"
+    },
+    {
+      "name": "Reload keeps deep-linked case, perspective, step, revision",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "overview-390: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=390, innerWidth=390"
+    },
+    {
+      "name": "overview-360: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=360, innerWidth=360"
+    },
+    {
+      "name": "Mobile inspector toggle visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile inspector expands",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reduced motion defaults Motion to off",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No external runtime requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No failed requests",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "screenshots": [
+    "overview-1440.png",
+    "overview-expanded-1440.png",
+    "overview-edi7-1440.png",
+    "mak01-1440.png",
+    "colophon-1440.png",
+    "xref-1440.png",
+    "mak02-1440.png",
+    "atlas-1440.png",
+    "uart-1440.png",
+    "agent-1440.png",
+    "clock-1440.png",
+    "work-1440.png",
+    "papers-1440.png",
+    "paper-01-1440.png",
+    "paper-01-plain-1440.png",
+    "about-1440.png",
+    "lab-hub-1440.png",
+    "overview-amber-1440.png",
+    "overview-paper-1440.png",
+    "paper-02-paper-theme-1440.png",
+    "mak01-2d-1440.png",
+    "overview-1280.png",
+    "overview-768.png",
+    "overview-390.png",
+    "overview-390-menu.png",
+    "overview-360.png",
+    "mak01-390.png",
+    "mak01-390-inspector.png",
+    "mak02-390.png",
+    "paper-390.png",
+    "overview-reduced-motion-1440.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "notes": [
+    "overview svg fallback present while waiting for 3D: true"
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "finishedAt": "2026-12-30T20:57:53.001Z"
+}

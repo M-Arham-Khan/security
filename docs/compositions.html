@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRACE / MAK — composition studies</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 32px; background: #0e1116; color: #dbe2ea; font: 15px/1.5 "IBM Plex Sans", system-ui, sans-serif; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  h2 { font-size: 16px; margin: 28px 0 6px; }
+  p { max-width: 74ch; margin: 0 0 8px; color: #a9b4c0; }
+  code, .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 18px; }
+  .card { border: 1px solid #2a323d; border-radius: 8px; padding: 14px; background: #12161c; }
+  .card h3 { margin: 0 0 4px; font-size: 15px; }
+  .card .verdict { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #f2b35d; }
+  .card.chosen { border-color: #57d6c4; }
+  .card.chosen .verdict { color: #57d6c4; }
+  svg { display: block; width: 100%; height: auto; margin: 8px 0 4px; }
+  .wire { fill: #161b22; stroke: #3a4552; stroke-width: 1; }
+  .accent { fill: rgba(87,214,196,.22); stroke: #57d6c4; stroke-width: 1; }
+  .amber { fill: rgba(242,179,93,.2); stroke: #f2b35d; stroke-width: 1; }
+  .txt { fill: #dbe2ea; font: 9px "IBM Plex Mono", monospace; }
+  .dim { fill: #8391a1; font: 8px "IBM Plex Mono", monospace; }
+  .phone { width: 132px; margin-top: 6px; }
+  .phone svg { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin-top: 16px; font-size: 13px; }
+  th, td { border: 1px solid #2a323d; padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: #171d25; }
+  .note { font-size: 12px; color: #8391a1; margin-top: 18px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <h1>Composition studies</h1>
+  <p>Three compositions for TRACE / MAK, compared at 1440×900 and 390×844 before implementation. Wireframes are static SVG; the deployed site is separate. <strong>Option B</strong> was chosen, with option A's reading surface for Work, Papers, About, and the journal.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>A · Editorial first</h3>
+      <div class="verdict">Not chosen · reading-first</div>
+      <svg viewBox="0 0 300 188" role="img" aria-label="Desktop wireframe: editorial hero with large name and small stage preview.">
+        <rect class="wire" x="0" y="0" width="300" height="188"/>
+        <rect class="wire" x="0" y="0" width="300" height="18"/>
+        <rect class="dim" x="8" y="5" width="30" height="8" fill="#3a4552"/>
+        <rect class="dim" x="230" y="5" width="60" height="8" fill="#2a323d"/>
+        <rect class="txt" x="12" y="52" width="120" height="14" fill="#dbe2ea" opacity=".85"/>
+        <rect class="dim" x="12" y="72" width="170" height="6" fill="#3a4552"/>
+        <rect class="dim" x="12" y="82" width="140" height="6" fill="#2a323d"/>
+        <rect class="amber" x="12" y="98" width="46" height="14"/>
+        <rect class="wire" x="12" y="124" width="276" height="54"/>
+        <circle class="amber" cx="150" cy="151" r="14"/>
+        <rect class="dim" x="190" y="138" width="86" height="26" fill="#1c232c"/>
+      </svg>
+      <svg class="phone" viewBox="0 0 132 110" role="img" aria-label="Mobile wireframe: text-first, stage below the fold.">
+        <rect class="wire" x="0" y="0" width="132" height="110"/>
+        <rect class="dim" x="8" y="10" width="70" height="9" fill="#dbe2ea" opacity=".85"/>
+        <rect class="dim" x="8" y="26" width="100" height="5" fill="#3a4552"/>
+        <rect class="dim" x="8" y="35" width="84" height="5" fill="#2a323d"/>
+        <rect class="amber" x="8" y="48" width="36" height="11"/>
+        <rect class="wire" x="8" y="72" width="116" height="30"/>
+      </svg>
+      <p><strong>For:</strong> strongest reading experience, lowest risk.</p>
+      <p><strong>Against:</strong> hides the signature trace interaction; the 3D stage looks decorative; mobile stage falls below the fold.</p>
+    </div>
+
+    <div class="card chosen">
+      <h3>B · Workbench first</h3>
+      <div class="verdict">Chosen</div>
+      <svg viewBox="0 0 300 188" role="img" aria-label="Desktop wireframe: compact name, stage, hex strip, listing, inspector and panels.">
+        <rect class="wire" x="0" y="0" width="300" height="188"/>
+        <rect class="wire" x="0" y="0" width="300" height="18"/>
+        <rect class="dim" x="8" y="5" width="30" height="8" fill="#3a4552"/>
+        <rect class="dim" x="230" y="5" width="60" height="8" fill="#2a323d"/>
+        <rect class="txt" x="10" y="26" width="120" height="10" fill="#dbe2ea" opacity=".85"/>
+        <rect class="dim" x="10" y="40" width="170" height="5" fill="#3a4552"/>
+        <rect class="accent" x="10" y="52" width="176" height="66"/>
+        <circle class="amber" cx="62" cy="85" r="17"/>
+        <circle class="amber" cx="134" cy="85" r="9" opacity=".7"/>
+        <rect class="accent" x="194" y="52" width="96" height="66"/>
+        <rect class="dim" x="202" y="60" width="60" height="5" fill="#57d6c4"/>
+        <rect class="dim" x="202" y="72" width="78" height="4" fill="#3a4552"/>
+        <rect class="dim" x="202" y="82" width="70" height="4" fill="#2a323d"/>
+        <rect class="dim" x="202" y="92" width="74" height="4" fill="#2a323d"/>
+        <rect class="wire" x="10" y="122" width="176" height="16"/>
+        <rect class="amber" x="48" y="126" width="22" height="8"/>
+        <rect class="wire" x="10" y="142" width="176" height="34"/>
+        <rect class="dim" x="18" y="149" width="90" height="4" fill="#3a4552"/>
+        <rect class="dim" x="18" y="158" width="110" height="4" fill="#2a323d"/>
+        <rect class="dim" x="18" y="167" width="80" height="4" fill="#2a323d"/>
+      </svg>
+      <svg class="phone" viewBox="0 0 132 110" role="img" aria-label="Mobile wireframe: statement, stage, hex strip, and inspector button.">
+        <rect class="wire" x="0" y="0" width="132" height="110"/>
+        <rect class="dim" x="8" y="8" width="76" height="8" fill="#dbe2ea" opacity=".85"/>
+        <rect class="dim" x="8" y="20" width="100" height="4" fill="#3a4552"/>
+        <rect class="accent" x="8" y="30" width="116" height="42"/>
+        <circle class="amber" cx="46" cy="51" r="11"/>
+        <rect class="wire" x="8" y="76" width="116" height="12"/>
+        <rect class="amber" x="36" y="79" width="16" height="6"/>
+        <rect class="wire" x="8" y="92" width="116" height="12"/>
+        <rect class="accent" x="96" y="92" width="28" height="12"/>
+      </svg>
+      <p><strong>For:</strong> the signature interaction is visible in the first viewport; DOM inspector and table keep it accessible; one canvas reused across six stage configurations.</p>
+      <p><strong>Against:</strong> stage performance on low-end devices; more moving parts to test. Mitigated by deferred engine load, 2D profile, SVG fallback, and the inspector FAB on mobile.</p>
+    </div>
+
+    <div class="card">
+      <h3>C · Spatial world</h3>
+      <div class="verdict">Not chosen · costly novelty</div>
+      <svg viewBox="0 0 300 188" role="img" aria-label="Desktop wireframe: full-screen 3D world with minimal HUD.">
+        <rect class="wire" x="0" y="0" width="300" height="188"/>
+        <rect class="wire" x="0" y="0" width="300" height="18"/>
+        <circle class="accent" cx="80" cy="90" r="24"/>
+        <circle class="accent" cx="168" cy="70" r="14" opacity=".7"/>
+        <circle class="amber" cx="208" cy="118" r="28"/>
+        <path d="M80 90 L168 70 L208 118 Z" fill="none" stroke="#3a4552"/>
+        <rect class="dim" x="12" y="160" width="90" height="5" fill="#3a4552"/>
+        <rect class="dim" x="240" y="160" width="48" height="5" fill="#2a323d"/>
+      </svg>
+      <svg class="phone" viewBox="0 0 132 110" role="img" aria-label="Mobile wireframe: 3D scene fills the viewport, text sits in a small sheet.">
+        <rect class="wire" x="0" y="0" width="132" height="110"/>
+        <circle class="accent" cx="60" cy="44" r="22"/>
+        <circle class="amber" cx="92" cy="62" r="12"/>
+        <rect class="wire" x="6" y="74" width="120" height="30"/>
+        <rect class="dim" x="14" y="82" width="70" height="5" fill="#3a4552"/>
+      </svg>
+      <p><strong>For:</strong> highest novelty; memorable.</p>
+      <p><strong>Against:</strong> text and evidence become secondary; touch navigation is awkward; highest performance and accessibility risk; harder to keep honest since the world can imply relationships that are not in the data.</p>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th>Criterion</th><th>A · Editorial</th><th>B · Workbench</th><th>C · Spatial</th></tr></thead>
+    <tbody>
+      <tr><td>1440×900 first viewport</td><td>Name and statement dominate; small stage preview</td><td>Compact name, stage, hex strip, inspector; listing and panels below</td><td>Full-screen canvas with sparse HUD</td></tr>
+      <tr><td>390×844 first viewport</td><td>Statement; stage below fold</td><td>Statement, stage, hex strip; inspector behind a button; panels below</td><td>Canvas fills screen; text in bottom sheet</td></tr>
+      <tr><td>Selection-to-evidence link</td><td>Weak</td><td>Direct: byte → instruction → stage → inspector</td><td>Hidden in world coordinates</td></tr>
+      <tr><td>Accessibility</td><td>Strong</td><td>Strong: real buttons, table, listing, inspector, 2D/SVG fallback</td><td>Weak without a parallel DOM</td></tr>
+      <tr><td>Performance risk</td><td>Low</td><td>Medium, deferred engine and 2D mode</td><td>High on phones</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Choice: B + A's reading surface (Work, Papers, About, journal). The stage stays useful without WebGL because every view has a DOM or SVG counterpart. The 3D engine is a single dynamically imported module shared by six scenes; switching to 2D disposes it.</p>
+</body>
+</html>
